@@ -62,6 +62,74 @@
         --animate-leap: leap 6s ease-in-out 1s infinite both;
         --animate-splash-out: splash 6s ease-out 1s infinite both;
         --animate-splash-in: splash 6s ease-out 3.7s infinite both;
+
+        @keyframes blink {
+          50% { opacity: 0; }
+        }
+        @keyframes morph {
+          0%, 100% {
+            clip-path: polygon(0% 0%, 50% 0%, 100% 0%, 100% 50%, 100% 100%, 50% 100%, 0% 100%, 0% 50%);
+            transform: rotate(0deg);
+          }
+          25% { clip-path: polygon(25% 25%, 50% 0%, 75% 25%, 100% 50%, 75% 75%, 50% 100%, 25% 75%, 0% 50%); }
+          50% {
+            clip-path: polygon(35% 35%, 50% 0%, 65% 35%, 100% 50%, 65% 65%, 50% 100%, 35% 65%, 0% 50%);
+            transform: rotate(90deg);
+          }
+          75% { clip-path: polygon(20% 10%, 60% 0%, 100% 0%, 100% 40%, 90% 80%, 40% 100%, 0% 100%, 0% 60%); }
+        }
+        @keyframes glow {
+          from {
+            filter: brightness(1) hue-rotate(0deg) drop-shadow(0 0 0 var(--color-salmon-400));
+            transform: scale(0.9);
+          }
+          to {
+            filter: brightness(1.15) hue-rotate(-30deg) drop-shadow(0 0 1.75rem var(--color-salmon-400));
+            transform: scale(1.1);
+          }
+        }
+        @keyframes drift {
+          0%, 100% { transform: translate(0, -2.5rem); }
+          33% { transform: translate(2.5rem, 1.5rem); }
+          66% { transform: translate(-2.5rem, 1.5rem); }
+        }
+        /* Scene keyframes use px to match the SVG's 800 x 450 grid */
+        @keyframes pulse-scale {
+          from { transform: scale(0.95); }
+          to { transform: scale(1.05); }
+        }
+        @keyframes float {
+          to { transform: translateX(90px); }
+        }
+        @keyframes float-back {
+          to { transform: translateX(-70px); }
+        }
+        @keyframes roll {
+          to { transform: translateX(-480px); }
+        }
+        @keyframes bob {
+          from { transform: translateY(0) rotate(-3deg); }
+          to { transform: translateY(5px) rotate(3deg); }
+        }
+        @keyframes glide {
+          from { transform: translate(-350px, 20px); }
+          50% { transform: translate(200px, -10px); }
+          to { transform: translate(750px, 20px); }
+        }
+        @keyframes flap {
+          to { transform: scaleY(0.4); }
+        }
+        @keyframes leap {
+          0% { transform: translate(0, 30px) rotate(-55deg); }
+          25% { transform: translate(90px, -150px) rotate(0deg); }
+          50%, 100% { transform: translate(180px, 30px) rotate(55deg); }
+        }
+        @keyframes splash {
+          0% { opacity: 0; transform: scale(0.3); }
+          5% { opacity: 1; }
+          25%, 100% { opacity: 0; transform: scale(1.6); }
+        }
+      }
     </style>
   </head>
 
