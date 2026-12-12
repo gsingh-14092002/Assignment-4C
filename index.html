@@ -597,5 +597,30 @@
         <a href="#top" class="font-mono text-ink-300 transition hover:text-salmon-400">back to top ↑</a>
       </div>
     </footer>
+
+        <script>
+      // Close the mobile menu after a link is chosen
+      const mobileMenu = document.getElementById("mobile-menu");
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => mobileMenu.hidePopover());
+      });
+
+      // Highlight the nav link for the section currently in view
+      const navLinks = document.querySelectorAll("[data-nav]");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach((link) => {
+            if (link.getAttribute("href") === `#${entry.target.id}`) {
+              link.setAttribute("aria-current", "location");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+
+      document.querySelectorAll("main section[id]").forEach((section) => observer.observe(section));
+    </script>
   </body>
 </html>
