@@ -346,6 +346,110 @@
           </ul>
         </div>
       </section>
+
+      <!-- PROJECTS -->
+<section id="projects" aria-labelledby="projects-title" class="scroll-mt-16 border-t border-ink-800 bg-ink-900/40">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-24">
+    <p class="font-mono text-sm text-salmon-400">04 <span class="text-ink-500">//</span> projects</p>
+    <h2 id="projects-title" class="mt-3 font-display text-3xl font-semibold text-ink-100 sm:text-4xl">Projects</h2>
+    <div class="mt-12 grid gap-6 lg:grid-cols-3">
+      <!-- Featured: Salmon Run SVG -->
+      <article class="overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 lg:col-span-3 lg:grid lg:grid-cols-[1.6fr_1fr]">
+        <figure class="bg-ink-950 p-3 sm:p-4">
+          <svg viewBox="0 0 800 450" role="img" aria-labelledby="scene-title scene-desc" class="block h-auto w-full overflow-hidden rounded-xl">
+            <title id="scene-title">Salmon jumping on the coast</title>
+            <desc id="scene-desc">A coastal scene at dusk with mountains, evergreen trees, a glowing sun, drifting clouds, gulls, a small sailboat and a salmon leaping out of rolling waves.</desc>
+            <defs>
+              <linearGradient id="sky-gradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" class="[stop-color:var(--color-ink-800)]" />
+                <stop offset="65%" class="[stop-color:var(--color-salmon-600)]" />
+                <stop offset="100%" class="[stop-color:var(--color-salmon-300)]" />
+              </linearGradient>
+              <linearGradient id="fish-gradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" class="[stop-color:var(--color-salmon-600)]" />
+                <stop offset="100%" class="[stop-color:var(--color-salmon-300)]" />
+              </linearGradient>
+            </defs>
+            <!-- Sky -->
+            <rect width="800" height="450" fill="url(#sky-gradient)" />
+            <!-- Sun: rays rotate, core pulses -->
+            <g transform="translate(620 190)">
+              <g class="origin-center fill-salmon-300 transform-fill motion-safe:animate-sun-spin">
+                <path d="M0 -92 L7 -70 L-7 -70 Z M0 92 L7 70 L-7 70 Z M-92 0 L-70 7 L-70 -7 Z M92 0 L70 7 L70 -7 Z M65 -65 L54 -44 L44 -54 Z M-65 65 L-54 44 L-44 54 Z M-65 -65 L-44 -54 L-54 -44 Z M65 65 L44 54 L54 44 Z" />
+              </g>
+              <circle r="52" class="origin-center fill-[#ffe1c4] transform-fill motion-safe:animate-sun-pulse" />
+            </g>
+            <!-- Clouds -->
+            <g class="fill-ink-100/25 motion-safe:animate-float">
+              <ellipse cx="160" cy="90" rx="58" ry="20" />
+              <ellipse cx="135" cy="78" rx="30" ry="22" />
+              <ellipse cx="180" cy="72" rx="34" ry="26" />
+            </g>
+            <g class="fill-ink-100/20 motion-safe:animate-float-back">
+              <ellipse cx="420" cy="60" rx="44" ry="15" />
+              <ellipse cx="405" cy="50" rx="22" ry="16" />
+              <ellipse cx="438" cy="46" rx="26" ry="19" />
+            </g>
+            <!-- Gulls -->
+            <g class="fill-none stroke-ink-900 stroke-[2.5] [stroke-linecap:round] motion-safe:animate-glide">
+              <g transform="translate(250 150)"><path class="origin-center transform-fill motion-safe:animate-flap" d="M0 0 q10 -10 20 0 q10 -10 20 0" /></g>
+              <g transform="translate(300 175)"><path class="origin-center transform-fill motion-safe:animate-flap-2" d="M0 0 q8 -8 16 0 q8 -8 16 0" /></g>
+              <g transform="translate(215 185)"><path class="origin-center transform-fill motion-safe:animate-flap-3" d="M0 0 q7 -7 14 0 q7 -7 14 0" /></g>
+            </g>
+            <!-- Mountains -->
+            <polygon class="fill-ink-600" points="0,330 120,170 210,250 330,130 470,280 560,200 700,300 800,240 800,330" />
+            <polygon class="fill-ink-300" points="330,130 305,165 322,160 335,172 350,158 362,167" />
+            <polygon class="fill-ink-300" points="120,170 102,192 118,188 128,198 138,186" />
+            <polygon class="fill-tide-900" points="0,330 60,260 150,300 250,230 380,330" />
+            <polygon class="fill-tide-900" points="430,330 560,250 640,285 720,235 800,280 800,330" />
+            <!-- Evergreen trees -->
+            <g class="fill-ink-900">
+              <polygon points="30,318 45,268 60,318" />
+              <polygon points="55,318 72,255 89,318" />
+              <polygon points="85,318 98,280 111,318" />
+              <polygon points="640,318 655,272 670,318" />
+              <polygon points="665,318 684,258 703,318" />
+              <polygon points="700,318 713,282 726,318" />
+              <polygon points="740,318 757,262 774,318" />
+            </g>
+            <!-- Back wave -->
+            <path class="fill-tide-800 motion-safe:animate-roll" d="M0 318 q30 -8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V450 H0 Z" />
+            <!-- Sailboat -->
+            <g class="origin-center transform-fill motion-safe:animate-bob">
+              <path class="fill-ink-950" d="M110 326 H190 L176 344 H124 Z" />
+              <line class="stroke-ink-950 stroke-3" x1="150" y1="326" x2="150" y2="262" />
+              <path class="fill-ink-100" d="M153 266 L153 322 L186 322 Z" />
+              <path class="fill-salmon-300" d="M147 274 L147 322 L122 322 Z" />
+            </g>
+            <!-- Salmon: drawn behind the front wave so it hides underwater -->
+            <g transform="translate(330 380)">
+              <g class="origin-center transform-fill motion-safe:animate-leap">
+                <path fill="url(#fish-gradient)" d="M-42 0 C-28 -16 12 -18 34 -4 C40 0 40 2 34 6 C12 18 -28 16 -42 0 Z" />
+                <path class="fill-salmon-600" d="M-40 0 L-60 -14 L-54 0 L-60 14 Z" />
+                <path class="fill-salmon-600" d="M-6 -14 L6 -24 L12 -12 Z" />
+                <circle class="fill-ink-950" cx="24" cy="-3" r="2.5" />
+              </g>
+            </g>
+            <!-- Front wave -->
+            <path class="fill-tide-900 motion-safe:animate-roll-fast" d="M0 345 q40 -10 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 V450 H0 Z" />
+            <!-- Splash ripples -->
+            <ellipse class="origin-center fill-none stroke-ink-100 stroke-2 opacity-0 transform-fill motion-safe:animate-splash-out" cx="345" cy="344" rx="26" ry="6" />
+            <ellipse class="origin-center fill-none stroke-ink-100 stroke-2 opacity-0 transform-fill motion-safe:animate-splash-in" cx="505" cy="344" rx="26" ry="6" />
+          </svg>
+          <figcaption class="mt-3 px-1 font-mono text-xs text-ink-300">Hand-built SVG shapes animated with CSS transforms, opacity and keyframes.</figcaption>
+        </figure>
+        <div class="flex flex-col justify-center p-6 sm:p-8">
+          <p class="font-mono text-xs tracking-widest text-tide-400 uppercase">Featured · SVG animation</p>
+          <h3 class="mt-3 font-display text-2xl font-semibold text-ink-100">Salmon Run SVG Animation</h3>
+          <p class="mt-4 leading-relaxed">An original illustration of the coast near Campbell River, the "Salmon Capital of the World." The scene is drawn as inline SVG and animated with CSS keyframes: the sun's rays turn, clouds and gulls drift past, the waves roll, a small boat bobs and a salmon leaps out of the water.</p>
+          <ul class="mt-6 flex flex-wrap gap-2 font-mono text-xs" aria-label="Tools used">
+            <li class="rounded-full border border-ink-600 px-3 py-1">SVG</li>
+            <li class="rounded-full border border-ink-600 px-3 py-1">CSS keyframes</li>
+            <li class="rounded-full border border-ink-600 px-3 py-1">transforms</li>
+          </ul>
+        </div>
+      </article>
+      
     </main>
   </body>
 </html>
