@@ -449,7 +449,89 @@
           </ul>
         </div>
       </article>
-      
+
+            <!-- CSS Shape Animations -->
+      <article class="rounded-2xl border border-ink-700 bg-ink-900 p-6 sm:p-8 lg:col-span-3">
+        <div class="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="font-mono text-xs tracking-widest text-tide-400 uppercase">Pure CSS</p>
+            <h3 class="mt-3 font-display text-2xl font-semibold text-ink-100">CSS Shape Animations</h3>
+          </div>
+          <p class="max-w-xl leading-relaxed md:text-end">A showcase of three shape animations built with pure CSS keyframes. Each one uses a different technique, clip-path, filters and blend modes, to create calm, nature-inspired motion.</p>
+        </div>
+        <ul class="mt-8 grid gap-4 sm:grid-cols-3">
+          <li class="rounded-xl border border-ink-700 bg-ink-950 p-4">
+            <div class="grid h-52 place-items-center overflow-hidden rounded-lg bg-[radial-gradient(circle_at_center,var(--color-ink-800),var(--color-ink-950))]" aria-hidden="true">
+              <div class="size-32 bg-linear-135 from-tide-400 to-salmon-400 motion-safe:animate-morph"></div>
+            </div>
+            <h4 class="mt-4 font-display font-semibold text-ink-100">Morphing Leaf</h4>
+            <p class="mt-1 text-sm">Uses <code class="font-mono text-salmon-300">clip-path</code> to change shape.</p>
+          </li>
+          <li class="rounded-xl border border-ink-700 bg-ink-950 p-4">
+            <div class="grid h-52 place-items-center overflow-hidden rounded-lg bg-[radial-gradient(circle_at_center,var(--color-ink-800),var(--color-ink-950))]" aria-hidden="true">
+              <div class="size-28 rounded-full bg-radial from-[#fff1e0] via-salmon-400 to-salmon-600 motion-safe:animate-glow"></div>
+            </div>
+            <h4 class="mt-4 font-display font-semibold text-ink-100">Glowing Sun</h4>
+            <p class="mt-1 text-sm">Uses <code class="font-mono text-salmon-300">filter</code> to glow and shift colour.</p>
+          </li>
+          <li class="rounded-xl border border-ink-700 bg-ink-950 p-4">
+            <div class="relative h-52 overflow-hidden rounded-lg bg-[radial-gradient(circle_at_center,var(--color-ink-800),var(--color-ink-950))]" aria-hidden="true">
+              <span class="absolute inset-0 m-auto size-24 rounded-full bg-salmon-500 mix-blend-screen motion-safe:animate-drift"></span>
+              <span class="absolute inset-0 m-auto size-24 rounded-full bg-tide-500 mix-blend-screen motion-safe:animate-drift-2"></span>
+              <span class="absolute inset-0 m-auto size-24 rounded-full bg-[#6d5bd0] mix-blend-screen motion-safe:animate-drift-3"></span>
+            </div>
+            <h4 class="mt-4 font-display font-semibold text-ink-100">Overlapping Circles</h4>
+            <p class="mt-1 text-sm">Uses <code class="font-mono text-salmon-300">mix-blend-mode</code> to mix colours.</p>
+          </li>
+        </ul>
+      </article>
+      <!-- Mobile apps -->
+      <article class="group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 transition hover:-translate-y-1 hover:border-tide-400/50">
+        <div class="relative h-64 overflow-hidden bg-linear-to-b from-ink-800 to-ink-900 px-6 pt-8">
+          <div class="absolute inset-x-10 top-10 h-40 rounded-full bg-salmon-400/20 blur-3xl" aria-hidden="true"></div>
+          <img src="images/komox-first-nation.webp" alt="K'ómoks First Nation app home screen with a totem pole and coastal painting behind the menu buttons" width="520" height="994" loading="lazy" class="relative mx-auto h-80 w-auto drop-shadow-2xl transition duration-500 group-hover:-translate-y-3">
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="font-display text-xl font-semibold text-ink-100">Komox First Nation App</h3>
+          <p class="mt-3 flex-1 leading-relaxed">A responsive mobile app created using MIT App Inventor about the K'ómoks First Nation. The app introduces users to local history, totem poles, and language while presenting the information through a simple and user-friendly mobile interface.</p>
+          <ul class="mt-5 flex flex-wrap gap-2 font-mono text-xs" aria-label="Tools used">
+            <li class="rounded-full border border-ink-600 px-3 py-1">MIT App Inventor</li>
+            <li class="rounded-full border border-ink-600 px-3 py-1">Mobile</li>
+          </ul>
+        </div>
+      </article>
+      <article class="group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 transition hover:-translate-y-1 hover:border-tide-400/50">
+        <div class="relative h-64 overflow-hidden bg-linear-to-b from-ink-800 to-ink-900 px-6 pt-8">
+          <div class="absolute inset-x-10 top-10 h-40 rounded-full bg-tide-400/20 blur-3xl" aria-hidden="true"></div>
+          <img src="images/my-city-campbell-river.webp" alt="My City Campbell River app showing the category menu open on Coffee Shops" width="479" height="1000" loading="lazy" class="relative mx-auto h-80 w-auto drop-shadow-2xl transition duration-500 group-hover:-translate-y-3">
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="font-display text-xl font-semibold text-ink-100">My City Campbell River</h3>
+          <p class="mt-3 flex-1 leading-relaxed">A mobile application featuring different places to explore in Campbell River. The app includes categories such as restaurants, coffee shops, parks, and tourist attractions, allowing users to discover different locations and learn more about what the city has to offer.</p>
+          <ul class="mt-5 flex flex-wrap gap-2 font-mono text-xs" aria-label="Tools used">
+            <li class="rounded-full border border-ink-600 px-3 py-1">Android</li>
+            <li class="rounded-full border border-ink-600 px-3 py-1">Mobile</li>
+          </ul>
+        </div>
+      </article>
+      <article class="group flex flex-col overflow-hidden rounded-2xl border border-ink-700 bg-ink-900 transition hover:-translate-y-1 hover:border-tide-400/50">
+        <div class="relative h-64 overflow-hidden bg-linear-to-b from-ink-800 to-ink-900 px-6 pt-8">
+          <div class="absolute inset-x-10 top-10 h-40 rounded-full bg-salmon-400/20 blur-3xl" aria-hidden="true"></div>
+          <img src="images/fitness-categories.webp" alt="Fitness Categories app listing chest, legs, back, arms and core workouts" width="482" height="1000" loading="lazy" class="relative mx-auto h-80 w-auto drop-shadow-2xl transition duration-500 group-hover:-translate-y-3">
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <h3 class="font-display text-xl font-semibold text-ink-100">Fitness Categories</h3>
+          <p class="mt-3 flex-1 leading-relaxed">A fitness mobile application featuring different exercise categories, including cardio, strength training, and flexibility. The app was designed to organize exercises into clear categories and provide users with a simple way to explore different types of workouts and fitness activities.</p>
+          <ul class="mt-5 flex flex-wrap gap-2 font-mono text-xs" aria-label="Tools used">
+            <li class="rounded-full border border-ink-600 px-3 py-1">Android</li>
+            <li class="rounded-full border border-ink-600 px-3 py-1">Mobile</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
     </main>
   </body>
 </html>
